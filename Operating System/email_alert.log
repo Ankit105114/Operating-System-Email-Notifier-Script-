@@ -1,0 +1,18 @@
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Timestamp: 2025-12-10 22:12:30
+To: ad@example.com
+Subject: CRITICAL: Errors detected in server logs
+Body:
+Errors found in /Users/ankitverma/Documents/Semester 3 Sprint 2/Operating System/sample.log:\n2025-12-10 10:10:45 ERROR Database connection failed: Connection refused
+2025-12-10 10:15:00 ERROR Payment gateway timeout: Transaction ID 12345
+2025-12-10 10:30:00 ERROR Critical system failure: Disk space full\n\n
+------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Timestamp: 2025-12-10 22:12:41
+To: ad@example.com
+Subject: CRITICAL: Errors detected in server logs
+Body:
+Errors found in /Users/ankitverma/Documents/Semester 3 Sprint 2/Operating System/sample.log:\n2025-12-10 10:10:45 ERROR Database connection failed: Connection refused
+2025-12-10 10:15:00 ERROR Payment gateway timeout: Transaction ID 12345
+2025-12-10 10:30:00 ERROR Critical system failure: Disk space full\n\n
+------------------------------------------------------------------------------------------------------------------------------------------------------

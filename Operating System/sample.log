@@ -1,0 +1,8 @@
+2025-12-10 10:00:01 INFO Service started successfully
+2025-12-10 10:05:23 WARN High memory usage detected
+2025-12-10 10:10:45 ERROR Database connection failed: Connection refused
+2025-12-10 10:11:00 INFO Retrying database connection
+2025-12-10 10:11:05 INFO Database connection established
+2025-12-10 10:15:00 ERROR Payment gateway timeout: Transaction ID 12345
+2025-12-10 10:20:00 INFO Scheduled maintenance complete
+2025-12-10 10:30:00 ERROR Critical system failure: Disk space full
